@@ -1,0 +1,7 @@
+# Netlify configuration for server-side password protection
+# Zero build step, zero Python, 100% pure JavaScript Edge Function.
+
+[[edge_functions]]
+  path = "/*"
+  function = "protect"
+

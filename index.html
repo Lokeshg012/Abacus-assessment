@@ -583,7 +583,17 @@
             window.location.href = "level" + pendingLevel + ".html";
         }, 600);
     }
+
+    function lockPortal() {
+        sessionStorage.clear();
+        window.location.href = "/__auth/logout";
+    }
 </script>
+
+<button onclick="lockPortal()" title="Lock Portal" style="position:fixed;top:18px;right:20px;z-index:450;display:inline-flex;align-items:center;gap:7px;padding:8px 14px;background:#ffffff;color:#475569;border:1px solid #e2e8f0;border-radius:10px;font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:13px;font-weight:600;cursor:pointer;box-shadow:0 2px 8px rgba(15,23,42,0.06);transition:all 0.18s ease;" onmouseover="this.style.borderColor='#cbd5e1';this.style.color='#0f172a';this.style.boxShadow='0 4px 12px rgba(15,23,42,0.1)';" onmouseout="this.style.borderColor='#e2e8f0';this.style.color='#475569';this.style.boxShadow='0 2px 8px rgba(15,23,42,0.06)';">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+    Lock Portal
+</button>
 
 </body>
 </html>
